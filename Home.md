@@ -4,17 +4,17 @@ Welcome to the Shadow Brokers wiki for Hackverse hackathon! This will be our cen
 
 **Team Members:**
 
-* [Name 1]
-* [Name 2]
-* [Name 3]
-* [Name 4] (and so on)
+* Pranay Kumar _[profile](https://github.com/Pranaykumar1729)_
+* Khaja Khadeerullah _[profile](https://github.com/khadeerthewizard)_
+* Sameer Shaik _[profile](https://github.com/SSameer20)_
+* Ameer Adnan
 
 **Hackathon Information:**
 
-* **Hackathon Name:** Hackverse
-* **Dates:** [Start Date] - [End Date]
+* **Hackathon Name:** _Hackverse_
+* **Dates:** _28-03-2024 - 29-03-2024_
 * **Theme (if any):** [Theme]
-* **Website:** [Hackverse Website URL] (if available)
+* **Website:** [Hackverse Website URL]
 
 **Project Idea:**
 
