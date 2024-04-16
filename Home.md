@@ -41,5 +41,4 @@ Welcome to the Docker Automation wiki! This will be our central hub for storing 
 
 **Let's get hacking!**
 
-This is just a starting point, and you can customize this wiki page to fit your team's specific needs. Feel free to add more sections such as:
 
