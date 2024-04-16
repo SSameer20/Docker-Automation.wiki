@@ -11,7 +11,7 @@ Welcome to the Docker Automation wiki! This will be our central hub for storing 
 
 **Project Idea:**
 
-* Our hackathon project idea is to create a Docker automation platform using Docker SDK along with React and Node.js.
+* Our project idea is to create a Docker automation platform using Docker SDK along with React and Node.js.
 * We aim to solve the problem of streamlining Docker container management and deployment processes.
 * Our unique solution integrates Docker SDK with a user-friendly interface built using React and a backend powered by Node.js.
 
