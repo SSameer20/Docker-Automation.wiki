@@ -1,58 +1,45 @@
-# Shadow Brokers - Hackverse Hackathon Wiki
+# Docker Automation
 
-Welcome to the Shadow Brokers wiki for Hackverse hackathon! This will be our central hub for storing information, collaborating on ideas, and documenting our progress throughout the event.
+Welcome to the Docker Automation wiki! This will be our central hub for storing information, collaborating on ideas, and documenting our progress throughout the project.
 
 **Team Members:**
-
+* Shaik Ameer Sohail _[profile](https://github.com/Sohail-9)_
 * Pranay Kumar _[profile](https://github.com/Pranaykumar1729)_
 * Khaja Khadeerullah _[profile](https://github.com/khadeerthewizard)_
 * Sameer Shaik _[profile](https://github.com/SSameer20)_
-* Ameer Adnan
 
-**Hackathon Information:**
-
-* **Hackathon Name:** _Hackverse_
-* **Dates:** _28-03-2024 - 29-03-2024_
-* **Theme (if any):** [Theme]
-* **Website:** [Hackverse Website URL]
 
 **Project Idea:**
 
-* Briefly describe your hackathon project idea here. 
-* What problem are you trying to solve?
-* What is your unique solution?
+* Our hackathon project idea is to create a Docker automation platform using Docker SDK along with React and Node.js.
+* We aim to solve the problem of streamlining Docker container management and deployment processes.
+* Our unique solution integrates Docker SDK with a user-friendly interface built using React and a backend powered by Node.js.
 
 **Tasks:**
 
-* List down the tasks involved in completing your project. 
-* Assign tasks to each team member (optional).
-* You can use a table here to structure your tasks:
-
-| Task | Assigned To | Status |
-|---|---|---|
-|  (Task 1) | (Name) | To Do |
-|  (Task 2) | (Name) | In Progress |
-|  (Task 3) | (Name) | Completed |
+| Task                                      | Assigned To    | Status     |
+|-------------------------------------------|-------------   |------------|
+| Set up basic project structure            | All            | Completed  |
+| Implement Docker SDK functionality        | All            | In Progress|
+| Design and develop React frontend         | Sameer         | Completed  |
+| Create backend API for Docker management  | Sohail, Khadeer| To Do      |
+| Integrate frontend with backend           | Khadeer        | In Progress|
+| Test and debug entire application         | Sohail         | To Do      |
 
 **Resources:**
 
-* List any helpful resources that your team might find useful during the hackathon. 
-* This could include relevant APIs, documentations, tutorials, or links to helpful tools.
+* Docker SDK documentation: [link](https://docs.docker.com/develop/sdk/)
+* React documentation: [link](https://reactjs.org/docs/getting-started.html)
+* Node.js documentation: [link](https://nodejs.org/en/docs/)
+* Docker API reference: [link](https://docs.docker.com/engine/api/v1.41/)
+* Tutorial on Docker automation: [link](https://www.docker.com/blog/docker-tutorial-series-part-1-an-introduction/)
 
 **Communication:**
 
-* Define your communication channels for the hackathon. 
-* Will you be using a chat platform like Discord or Slack? 
-* How often will you check in with each other?
+* We will use Slack for communication.
+* Daily check-ins will be scheduled at 10:00 AM to discuss progress and challenges.
 
 **Let's get hacking!**
 
 This is just a starting point, and you can customize this wiki page to fit your team's specific needs. Feel free to add more sections such as:
 
-* Project Timeline
-* Brainstorming Notes
-* Code Snippets
-* Challenges Faced
-* Lessons Learned
-
-Remember to keep this wiki updated throughout the hackathon to reflect your progress and decisions. 
